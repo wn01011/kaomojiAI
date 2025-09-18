@@ -1,0 +1,188 @@
+# ===========================
+# Node.js / NPM
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.pnp.*
+
+# ===========================
+# Build / Distribution
+# ===========================
+dist/
+dist-zip/
+build/
+*.zip
+*.crx
+*.pem
+*.xpi
+
+# ===========================
+# Development
+# ===========================
+# Local env files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Chrome Extension Specific
+# ===========================
+# Private key for extension
+key.pem
+*.pem
+
+# Temporary extension files
+.chrome/
+.extension/
+
+# Development builds
+dev-build/
+debug/
+
+# ===========================
+# AI Model / Data (Heavy Files)
+# ===========================
+# Large model files (다운로드나 빌드시 생성)
+models/*.bin
+models/*.pb
+models/*.tflite
+models/*.onnx
+models/checkpoints/
+*.weights
+
+# Large embedding files
+data/embeddings/*.json
+data/embeddings/*.npy
+data/embeddings/*.pkl
+
+# But keep the structure
+!models/.gitkeep
+!data/embeddings/.gitkeep
+
+# ===========================
+# Logs & Cache
+# ===========================
+logs/
+*.log
+.cache/
+.parcel-cache/
+.webpack/
+.rollup.cache/
+
+# ===========================
+# Testing
+# ===========================
+coverage/
+.nyc_output/
+test-results/
+*.lcov
+.coverage
+
+# ===========================
+# OS Generated
+# ===========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ===========================
+# Python (AI 모델 개발용)
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# ===========================
+# Personal / Sensitive
+# ===========================
+# API Keys
+config/keys.json
+config/api-keys.js
+secrets.json
+credentials.json
+
+# User data
+user-data/
+analytics/
+feedback/
+
+# Chrome profiles for testing
+chrome-profiles/
+test-profiles/
+
+# ===========================
+# Project Specific
+# ===========================
+# 개발 중 테스트 데이터
+test-data/
+sandbox/
+experiments/
+scratch/
+
+# 임시 카오모지 백업
+kaomoji-backup/
+temp-kaomoji/
+
+# 사용자 커스텀 데이터 (로컬 테스트)
+custom-kaomoji.json
+user-preferences.json
+
+# 번들 분석 리포트
+bundle-stats.html
+bundle-report/
+
+# ===========================
+# Keep these files
+# ===========================
+# 빈 폴더 유지용
+!.gitkeep
+!data/kaomoji.json  # 기본 카오모지 DB는 포함
+!models/README.md    # 모델 설치 가이드는 포함
