@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KaomojiAI Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        input:focus, textarea:focus {
+            border-color: #667eea;
+            outline: none;
+        }
+        .console-output {
+            background: #1a1a1a;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 12px;
+            max-height: 200px;
+            overflow-y: auto;
+            margin-top: 20px;
+        }
+        .console-line {
+            margin: 2px 0;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 KaomojiAI Test Page</h1>
+    
+    <div class="test-section">
+        <h2>Standard Input Fields</h2>
+        <input type="text" placeholder="Type here to test kaomoji recommendations...">
+        <input type="email" placeholder="Email input field...">
+        <input type="search" placeholder="Search input field...">
+    </div>
+
+    <div class="test-section">
+        <h2>Textarea</h2>
+        <textarea rows="4" placeholder="Type your message here... Try typing 'happy' or 'sad' or use shortcuts like :happy:"></textarea>
+    </div>
+
+    <div class="test-section">
+        <h2>ContentEditable Div</h2>
+        <div contenteditable="true" style="border: 2px solid #ddd; padding: 10px; min-height: 60px; border-radius: 4px;">
+            Click here and start typing...
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>Test Controls</h2>
+        <button onclick="checkExtension()">Check Extension Status</button>
+        <button onclick="clearConsole()">Clear Console</button>
+        <button onclick="testFocus()">Test Focus Event</button>
+        <button onclick="testManualPanel()">Test Manual Panel Show</button>
+    </div>
+
+    <div class="test-section">
+        <h2>Console Output</h2>
+        <div id="console-output" class="console-output">
+            <div class="console-line">Waiting for KaomojiAI...</div>
+        </div>
+    </div>
+
+    <script>
+        // Override console.log to display in page
+        const originalLog = console.log;
+        const consoleOutput = document.getElementById('console-output');
+        
+        console.log = function(...args) {
+            originalLog.apply(console, args);
+            const message = args.map(arg => 
+                typeof arg === 'object' ? JSON.stringify(arg, null, 2) : arg
+            ).join(' ');
+            
+            if (message.includes('[KaomojiAI]')) {
+                addConsoleMessage(message, 'log');
+            }
+        };
+
+        console.error = function(...args) {
+            const message = args.join(' ');
+            addConsoleMessage('ERROR: ' + message, 'error');
+        };
+
+        function addConsoleMessage(message, type) {
+            const line = document.createElement('div');
+            line.className = 'console-line';
+            line.style.color = type === 'error' ? '#f00' : '#0f0';
+            line.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            consoleOutput.appendChild(line);
+            consoleOutput.scrollTop = consoleOutput.scrollHeight;
+        }
+
+        function checkExtension() {
+            addConsoleMessage('Checking extension...', 'log');
+            
+            // Check test injection
+            if (window.KAOMOJI_AI_LOADED) {
+                addConsoleMessage('✅ Page context injection works', 'log');
+            } else {
+                addConsoleMessage('❌ Page context injection failed', 'error');
+            }
+            
+            if (window.KAOMOJI_AI_LOADED_CONTENT) {
+                addConsoleMessage('✅ Content script context works', 'log');
+            } else {
+                addConsoleMessage('❌ Content script context failed', 'error');
+            }
+            
+            // Check if detector exists
+            if (window.kaomojiDetector) {
+                addConsoleMessage('✅ KaomojiAI detector found!', 'log');
+                addConsoleMessage('Panel exists: ' + (!!window.kaomojiDetector.kaomojiPanel), 'log');
+            } else {
+                addConsoleMessage('❌ KaomojiAI detector NOT found', 'error');
+                
+                // Try to manually initialize
+                if (window.initKaomojiAI) {
+                    addConsoleMessage('Attempting manual initialization...', 'log');
+                    window.initKaomojiAI();
+                    
+                    setTimeout(() => {
+                        if (window.kaomojiDetector) {
+                            addConsoleMessage('✅ Manual initialization successful!', 'log');
+                        } else {
+                            addConsoleMessage('❌ Manual initialization failed', 'error');
+                        }
+                    }, 100);
+                }
+            }
+
+            // Check for KaomojiPanel class
+            if (window.KaomojiPanel) {
+                addConsoleMessage('✅ KaomojiPanel class exists', 'log');
+            } else {
+                addConsoleMessage('❌ KaomojiPanel class NOT found', 'error');
+            }
+
+            // Check for panel container
+            const panelContainer = document.getElementById('kaomoji-ai-panel-container');
+            if (panelContainer) {
+                addConsoleMessage('✅ Panel container found in DOM', 'log');
+            } else {
+                addConsoleMessage('❌ Panel container NOT in DOM', 'error');
+            }
+        }
+
+        function clearConsole() {
+            consoleOutput.innerHTML = '<div class="console-line">Console cleared</div>';
+        }
+
+        function testFocus() {
+            const input = document.querySelector('input[type="text"]');
+            input.focus();
+            addConsoleMessage('Focused on first input field', 'log');
+        }
+
+        function testManualPanel() {
+            addConsoleMessage('Testing manual panel show...', 'log');
+            
+            if (window.kaomojiDetector && window.kaomojiDetector.kaomojiPanel) {
+                const input = document.querySelector('input[type="text"]');
+                const rect = input.getBoundingClientRect();
+                
+                addConsoleMessage('Setting panel position...', 'log');
+                window.kaomojiDetector.kaomojiPanel.setPosition({
+                    top: rect.bottom + window.scrollY + 5,
+                    left: rect.left + window.scrollX
+                });
+                
+                addConsoleMessage('Calling show()...', 'log');
+                window.kaomojiDetector.kaomojiPanel.show();
+                
+                addConsoleMessage('Panel isVisible: ' + window.kaomojiDetector.kaomojiPanel.isVisible, 'log');
+                
+                // Check panel visibility
+                const container = document.getElementById('kaomoji-ai-panel-container');
+                if (container && container.shadowRoot) {
+                    const panel = container.shadowRoot.querySelector('.kaomoji-panel');
+                    if (panel) {
+                        addConsoleMessage('Panel classes: ' + panel.className, 'log');
+                        addConsoleMessage('Panel display: ' + getComputedStyle(panel).display, 'log');
+                    }
+                }
+            } else {
+                addConsoleMessage('Detector or panel not available', 'error');
+            }
+        }
+
+        // Auto-check on load
+        setTimeout(() => {
+            addConsoleMessage('Page loaded, auto-checking extension...', 'log');
+            checkExtension();
+        }, 1000);
+    </script>
+</body>
+</html>

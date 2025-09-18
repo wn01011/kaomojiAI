@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KaomojiAI</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <span class="logo-icon">✨</span>
+        <h1>KaomojiAI</h1>
+      </div>
+      <div class="header-actions">
+        <button id="settings-btn" class="icon-btn" title="Settings">⚙️</button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-section">
+      <input 
+        type="text" 
+        id="search-input" 
+        placeholder="Search kaomojis or type emotion..."
+        autocomplete="off"
+      />
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <button class="action-btn active" data-category="all">All</button>
+      <button class="action-btn" data-category="favorites">❤️ Favorites</button>
+      <button class="action-btn" data-category="recent">🕐 Recent</button>
+      <button class="action-btn" data-category="popular">🔥 Popular</button>
+    </div>
+
+    <!-- Emotion Categories -->
+    <div class="emotion-tabs">
+      <button class="emotion-btn" data-emotion="happy" title="Happy">😊</button>
+      <button class="emotion-btn" data-emotion="sad" title="Sad">😢</button>
+      <button class="emotion-btn" data-emotion="love" title="Love">❤️</button>
+      <button class="emotion-btn" data-emotion="angry" title="Angry">😠</button>
+      <button class="emotion-btn" data-emotion="surprised" title="Surprised">😮</button>
+      <button class="emotion-btn" data-emotion="confused" title="Confused">😕</button>
+      <button class="emotion-btn" data-emotion="cute" title="Cute">🥰</button>
+      <button class="emotion-btn" data-emotion="cool" title="Cool">😎</button>
+    </div>
+
+    <!-- Kaomoji Grid -->
+    <div class="kaomoji-grid" id="kaomoji-grid">
+      <!-- Kaomojis will be populated here -->
+    </div>
+
+    <!-- Status Bar -->
+    <div class="status-bar">
+      <div class="status-info">
+        <span id="status-text">Click any kaomoji to copy!</span>
+      </div>
+      <div class="status-actions">
+        <button id="help-btn" class="text-btn">Help</button>
+        <button id="shortcuts-btn" class="text-btn">Shortcuts</button>
+      </div>
+    </div>
+
+    <!-- Settings Panel (Hidden by default) -->
+    <div id="settings-panel" class="settings-panel hidden">
+      <div class="settings-header">
+        <h2>Settings</h2>
+        <button id="close-settings" class="icon-btn">✕</button>
+      </div>
+      <div class="settings-content">
+        <div class="setting-item">
+          <label for="auto-close">
+            <input type="checkbox" id="auto-close" checked>
+            Auto-close after copy
+          </label>
+        </div>
+        <div class="setting-item">
+          <label for="show-notifications">
+            <input type="checkbox" id="show-notifications" checked>
+            Show copy notifications
+          </label>
+        </div>
+        <div class="setting-item">
+          <label for="enable-shortcuts">
+            <input type="checkbox" id="enable-shortcuts" checked>
+            Enable text shortcuts (e.g., :happy:)
+          </label>
+        </div>
+        <div class="setting-item">
+          <button id="clear-history" class="button-secondary">Clear Usage History</button>
+        </div>
+        <div class="setting-item">
+          <button id="reset-preferences" class="button-danger">Reset All Preferences</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Help Panel (Hidden by default) -->
+    <div id="help-panel" class="help-panel hidden">
+      <div class="help-header">
+        <h2>How to Use</h2>
+        <button id="close-help" class="icon-btn">✕</button>
+      </div>
+      <div class="help-content">
+        <div class="help-item">
+          <h3>🎯 Quick Insert</h3>
+          <p>Type in any text field and KaomojiAI will suggest relevant kaomojis!</p>
+        </div>
+        <div class="help-item">
+          <h3>⌨️ Keyboard Shortcuts</h3>
+          <ul>
+            <li><kbd>Tab</kbd> - Navigate suggestions</li>
+            <li><kbd>Enter</kbd> - Insert selected</li>
+            <li><kbd>Alt + 1-5</kbd> - Quick insert</li>
+            <li><kbd>Esc</kbd> - Close panel</li>
+          </ul>
+        </div>
+        <div class="help-item">
+          <h3>💡 Text Shortcuts</h3>
+          <p>Type shortcuts like <code>:happy:</code> to auto-replace with kaomojis!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

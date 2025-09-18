@@ -1,0 +1,353 @@
+{
+  "kaomojis": [
+    {
+      "id": "happy_1",
+      "kaomoji": "(◕‿◕)",
+      "emotion": "happy",
+      "tags": ["smile", "cute", "friendly"],
+      "keywords": ["happy", "joy", "glad", "좋아", "기뻐"],
+      "popularity": 95
+    },
+    {
+      "id": "happy_2", 
+      "kaomoji": "(´▽｀)",
+      "emotion": "happy",
+      "tags": ["smile", "pleased"],
+      "keywords": ["happy", "content", "satisfied", "만족"],
+      "popularity": 90
+    },
+    {
+      "id": "happy_3",
+      "kaomoji": "(＾▽＾)",
+      "emotion": "happy",
+      "tags": ["smile", "cheerful"],
+      "keywords": ["happy", "excited", "yay", "신나"],
+      "popularity": 92
+    },
+    {
+      "id": "happy_4",
+      "kaomoji": "ヽ(´▽`)/",
+      "emotion": "happy",
+      "tags": ["celebration", "joy"],
+      "keywords": ["hooray", "celebrate", "축하", "야호"],
+      "popularity": 88
+    },
+    {
+      "id": "happy_5",
+      "kaomoji": "(≧▽≦)",
+      "emotion": "happy",
+      "tags": ["excited", "laugh"],
+      "keywords": ["lol", "haha", "ㅎㅎ", "하하"],
+      "popularity": 93
+    },
+    {
+      "id": "love_1",
+      "kaomoji": "(♥ω♥)",
+      "emotion": "love",
+      "tags": ["heart", "love", "cute"],
+      "keywords": ["love", "heart", "사랑", "좋아해"],
+      "popularity": 94
+    },
+    {
+      "id": "love_2",
+      "kaomoji": "(´∀｀)♡",
+      "emotion": "love",
+      "tags": ["heart", "affection"],
+      "keywords": ["love", "like", "crush", "설렘"],
+      "popularity": 89
+    },
+    {
+      "id": "love_3",
+      "kaomoji": "(●♡∀♡)",
+      "emotion": "love",
+      "tags": ["heart-eyes", "infatuated"],
+      "keywords": ["love", "wow", "amazing", "대박"],
+      "popularity": 87
+    },
+    {
+      "id": "sad_1",
+      "kaomoji": "(╥﹏╥)",
+      "emotion": "sad",
+      "tags": ["crying", "tears"],
+      "keywords": ["sad", "cry", "tears", "슬퍼", "울어"],
+      "popularity": 91
+    },
+    {
+      "id": "sad_2",
+      "kaomoji": "(T_T)",
+      "emotion": "sad",
+      "tags": ["crying", "upset"],
+      "keywords": ["sad", "cry", "ㅠㅠ", "힝"],
+      "popularity": 96
+    },
+    {
+      "id": "sad_3",
+      "kaomoji": "(；′⌒`)",
+      "emotion": "sad",
+      "tags": ["disappointed", "upset"],
+      "keywords": ["sad", "disappointed", "실망", "아쉬워"],
+      "popularity": 82
+    },
+    {
+      "id": "angry_1",
+      "kaomoji": "(╬ಠ益ಠ)",
+      "emotion": "angry",
+      "tags": ["rage", "mad"],
+      "keywords": ["angry", "mad", "rage", "화나", "빡쳐"],
+      "popularity": 85
+    },
+    {
+      "id": "angry_2",
+      "kaomoji": "(ﾉಠ益ಠ)ﾉ",
+      "emotion": "angry",
+      "tags": ["flip", "rage"],
+      "keywords": ["angry", "flip", "table", "뒤집"],
+      "popularity": 83
+    },
+    {
+      "id": "surprised_1",
+      "kaomoji": "(°o°)",
+      "emotion": "surprised",
+      "tags": ["shock", "wow"],
+      "keywords": ["wow", "omg", "surprised", "헉", "대박"],
+      "popularity": 88
+    },
+    {
+      "id": "surprised_2",
+      "kaomoji": "Σ(°ロ°)",
+      "emotion": "surprised",
+      "tags": ["shock", "gasp"],
+      "keywords": ["shock", "what", "헐", "뭐야"],
+      "popularity": 84
+    },
+    {
+      "id": "confused_1",
+      "kaomoji": "(・_・?)",
+      "emotion": "confused",
+      "tags": ["question", "puzzled"],
+      "keywords": ["huh", "what", "confused", "뭐지", "어?"],
+      "popularity": 86
+    },
+    {
+      "id": "confused_2",
+      "kaomoji": "( ﾟдﾟ)",
+      "emotion": "confused",
+      "tags": ["blank", "speechless"],
+      "keywords": ["blank", "speechless", "멍", "..."],
+      "popularity": 81
+    },
+    {
+      "id": "cute_1",
+      "kaomoji": "(◡ ω ◡)",
+      "emotion": "cute",
+      "tags": ["uwu", "adorable"],
+      "keywords": ["cute", "uwu", "귀여워", "깜찍"],
+      "popularity": 90
+    },
+    {
+      "id": "cute_2",
+      "kaomoji": "(´･ω･`)",
+      "emotion": "cute",
+      "tags": ["shy", "cute"],
+      "keywords": ["shy", "cute", "부끄", "쑥스러워"],
+      "popularity": 87
+    },
+    {
+      "id": "wink_1",
+      "kaomoji": "(◉◡◉)",
+      "emotion": "playful",
+      "tags": ["wink", "flirt"],
+      "keywords": ["wink", "flirt", "윙크", "ㅋ"],
+      "popularity": 85
+    },
+    {
+      "id": "cool_1",
+      "kaomoji": "(⌐■_■)",
+      "emotion": "cool",
+      "tags": ["sunglasses", "cool"],
+      "keywords": ["cool", "awesome", "멋져", "쿨"],
+      "popularity": 89
+    },
+    {
+      "id": "shrug_1",
+      "kaomoji": "¯\\_(ツ)_/¯",
+      "emotion": "neutral",
+      "tags": ["shrug", "whatever"],
+      "keywords": ["shrug", "idk", "whatever", "몰라", "글쎄"],
+      "popularity": 97
+    },
+    {
+      "id": "hug_1",
+      "kaomoji": "⊂(´･◡･⊂ )",
+      "emotion": "affection",
+      "tags": ["hug", "embrace"],
+      "keywords": ["hug", "embrace", "안아줘", "허그"],
+      "popularity": 86
+    },
+    {
+      "id": "dance_1",
+      "kaomoji": "♪┏(･o･)┛♪",
+      "emotion": "excited",
+      "tags": ["dance", "party"],
+      "keywords": ["dance", "party", "춤", "파티"],
+      "popularity": 84
+    },
+    {
+      "id": "sleep_1",
+      "kaomoji": "(－ω－) zzZ",
+      "emotion": "tired",
+      "tags": ["sleep", "tired"],
+      "keywords": ["sleep", "tired", "sleepy", "졸려", "잠"],
+      "popularity": 88
+    },
+    {
+      "id": "thumbsup_1",
+      "kaomoji": "(b^_^)b",
+      "emotion": "approval",
+      "tags": ["thumbsup", "good"],
+      "keywords": ["good", "nice", "ok", "굿", "좋아"],
+      "popularity": 85
+    },
+    {
+      "id": "fight_1",
+      "kaomoji": "(ง •̀_•́)ง",
+      "emotion": "determined",
+      "tags": ["fight", "determined"],
+      "keywords": ["fight", "fighting", "화이팅", "파이팅"],
+      "popularity": 91
+    },
+    {
+      "id": "sorry_1",
+      "kaomoji": "m(_ _)m",
+      "emotion": "apologetic",
+      "tags": ["sorry", "bow"],
+      "keywords": ["sorry", "apologize", "미안", "죄송"],
+      "popularity": 87
+    },
+    {
+      "id": "excited_1",
+      "kaomoji": "＼(＾O＾)／",
+      "emotion": "excited",
+      "tags": ["celebration", "yay"],
+      "keywords": ["yay", "excited", "woohoo", "와"],
+      "popularity": 86
+    },
+    {
+      "id": "wave_1",
+      "kaomoji": "(￣▽￣)ノ",
+      "emotion": "greeting",
+      "tags": ["wave", "bye"],
+      "keywords": ["bye", "hello", "hi", "안녕", "바이"],
+      "popularity": 88
+    }
+  ],
+  "emotions": {
+    "happy": {
+      "label": "Happy",
+      "icon": "😊",
+      "color": "#FFD700"
+    },
+    "sad": {
+      "label": "Sad",
+      "icon": "😢",
+      "color": "#4169E1"
+    },
+    "love": {
+      "label": "Love",
+      "icon": "❤️",
+      "color": "#FF69B4"
+    },
+    "angry": {
+      "label": "Angry",
+      "icon": "😠",
+      "color": "#FF4500"
+    },
+    "surprised": {
+      "label": "Surprised",
+      "icon": "😮",
+      "color": "#FF8C00"
+    },
+    "confused": {
+      "label": "Confused",
+      "icon": "😕",
+      "color": "#9370DB"
+    },
+    "cute": {
+      "label": "Cute",
+      "icon": "🥰",
+      "color": "#FFB6C1"
+    },
+    "cool": {
+      "label": "Cool",
+      "icon": "😎",
+      "color": "#00CED1"
+    },
+    "neutral": {
+      "label": "Neutral",
+      "icon": "😐",
+      "color": "#808080"
+    },
+    "playful": {
+      "label": "Playful",
+      "icon": "😜",
+      "color": "#9ACD32"
+    },
+    "affection": {
+      "label": "Affection",
+      "icon": "🤗",
+      "color": "#DDA0DD"
+    },
+    "tired": {
+      "label": "Tired",
+      "icon": "😴",
+      "color": "#708090"
+    },
+    "determined": {
+      "label": "Determined",
+      "icon": "💪",
+      "color": "#FF6347"
+    },
+    "apologetic": {
+      "label": "Apologetic",
+      "icon": "🙏",
+      "color": "#87CEEB"
+    },
+    "greeting": {
+      "label": "Greeting",
+      "icon": "👋",
+      "color": "#32CD32"
+    },
+    "excited": {
+      "label": "Excited",
+      "icon": "🎉",
+      "color": "#FF1493"
+    },
+    "approval": {
+      "label": "Approval",
+      "icon": "👍",
+      "color": "#00FA9A"
+    }
+  },
+  "shortcuts": {
+    ":happy:": "(◕‿◕)",
+    ":sad:": "(T_T)",
+    ":love:": "(♥ω♥)",
+    ":angry:": "(╬ಠ益ಠ)",
+    ":hug:": "⊂(´･◡･⊂ )",
+    ":shrug:": "¯\\_(ツ)_/¯",
+    ":fight:": "(ง •̀_•́)ง",
+    ":lol:": "(≧▽≦)",
+    ":cry:": "(╥﹏╥)",
+    ":wink:": "(◉◡◉)",
+    ":cool:": "(⌐■_■)",
+    ":sleep:": "(－ω－) zzZ",
+    ":dance:": "♪┏(･o･)┛♪",
+    ":sorry:": "m(_ _)m",
+    ":yay:": "＼(＾O＾)／",
+    ":bye:": "(￣▽￣)ノ",
+    ":thumbsup:": "(b^_^)b",
+    ":confused:": "(・_・?)",
+    ":cute:": "(◡ ω ◡)",
+    ":wow:": "(°o°)"
+  }
+}

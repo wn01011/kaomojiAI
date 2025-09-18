@@ -1,0 +1,35 @@
+/* kaomoji.css - Styles for injected content */
+
+/* This file is currently minimal as most styles are in Shadow DOM */
+
+/* Notification animations */
+@keyframes kaomojiSlideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes kaomojiSlideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Global notification styles */
+.kaomoji-notification {
+  animation: kaomojiSlideIn 0.3s ease-out;
+}
+
+.kaomoji-notification.hide {
+  animation: kaomojiSlideOut 0.3s ease-out;
+}

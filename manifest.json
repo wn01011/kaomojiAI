@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "KaomojiAI - Smart Kaomoji Recommendations",
+  "version": "1.0.0",
+  "description": "AI-powered kaomoji recommendations for every text input",
+  "icons": {
+    "16": "src/assets/icon16.png",
+    "48": "src/assets/icon48.png",
+    "128": "src/assets/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/simple-kaomoji.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "KaomojiAI",
+    "default_icon": {
+      "16": "src/assets/icon16.png",
+      "48": "src/assets/icon48.png",
+      "128": "src/assets/icon128.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/data/*",
+        "src/assets/*",
+        "src/styles/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
